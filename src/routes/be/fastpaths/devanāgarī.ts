@@ -184,22 +184,7 @@ const CHAR_DICT = new (class {
   }
 })();
 
-const VEDA_ACCENTS = [
-  "॑",
-  "॒",
-  "᳚",
-  "꣠",
-  "꣡",
-  "꣢",
-  "꣣",
-  "꣤",
-  "꣥",
-  "꣦",
-  "꣧",
-  "꣨",
-  "꣩",
-  "ꣳ"
-];
+const VEDA_ACCENTS = ["॑", "॒", "᳚", "꣠", "꣡", "꣢", "꣣", "꣤", "꣥", "꣦", "꣧", "꣨", "꣩", "ꣳ"];
 
 const UNASPIRATED_CONSONANTS = [
   "b",
